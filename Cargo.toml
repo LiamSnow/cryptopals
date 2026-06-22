@@ -1,0 +1,11 @@
+[workspace.package]
+edition = "2024"
+license = "GNU GPLv3"
+repository = "https://github.com/liamsnow/cryptopals"
+rust-version = "1.95.0"
+
+[workspace.dependencies]
+
+[workspace]
+members = []
+resolver = "3"
