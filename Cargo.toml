@@ -7,5 +7,5 @@ rust-version = "1.95.0"
 [workspace.dependencies]
 
 [workspace]
-members = []
+members = ["set1"]
 resolver = "3"
